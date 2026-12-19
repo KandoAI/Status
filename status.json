@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T07:39:05.412Z",
-  "runId": "50460856008",
+  "generatedAt": "2026-12-19T13:34:25.540Z",
+  "runId": "50493672763",
   "overall": "operational",
   "monitors": [
     {
@@ -9,9 +9,9 @@
       "name": "对话 API",
       "group": "对外入口",
       "status": "operational",
-      "ms": 924,
+      "ms": 1075,
       "reason": null,
-      "lastCheckedAt": "2026-12-19T07:39:05.412Z",
+      "lastCheckedAt": "2026-12-19T13:34:25.540Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     },
@@ -20,9 +20,9 @@
       "name": "账号服务",
       "group": "对外入口",
       "status": "operational",
-      "ms": 1207,
+      "ms": 1067,
       "reason": null,
-      "lastCheckedAt": "2026-12-19T07:39:05.412Z",
+      "lastCheckedAt": "2026-12-19T13:34:25.540Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     },
@@ -31,9 +31,9 @@
       "name": "管理后台",
       "group": "对外入口",
       "status": "operational",
-      "ms": 3024,
+      "ms": 4594,
       "reason": null,
-      "lastCheckedAt": "2026-12-19T07:39:05.412Z",
+      "lastCheckedAt": "2026-12-19T13:34:25.540Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     },
@@ -42,9 +42,9 @@
       "name": "内容服务（经对话 API 探测）",
       "group": "内部依赖",
       "status": "operational",
-      "ms": 1310,
+      "ms": 1190,
       "reason": null,
-      "lastCheckedAt": "2026-12-19T07:39:05.412Z",
+      "lastCheckedAt": "2026-12-19T13:34:25.540Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     },
@@ -53,9 +53,9 @@
       "name": "主数据库（经账号服务探测）",
       "group": "内部依赖",
       "status": "operational",
-      "ms": 2142,
+      "ms": 1680,
       "reason": null,
-      "lastCheckedAt": "2026-12-19T07:39:05.412Z",
+      "lastCheckedAt": "2026-12-19T13:34:25.540Z",
       "since": "2026-11-08T14:34:47.456Z",
       "openIncident": null
     },
@@ -64,9 +64,9 @@
       "name": "MCP 接入",
       "group": "内部依赖",
       "status": "operational",
-      "ms": 1463,
+      "ms": 1790,
       "reason": null,
-      "lastCheckedAt": "2026-12-19T07:39:05.412Z",
+      "lastCheckedAt": "2026-12-19T13:34:25.540Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     }
