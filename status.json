@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:43:33.844Z",
-  "runId": "51037101272",
-  "overall": "degraded",
+  "generatedAt": "2026-12-22T17:41:58.713Z",
+  "runId": "51126126920",
+  "overall": "operational",
   "monitors": [
     {
       "id": "llm-api",
       "name": "对话 API",
       "group": "对外入口",
       "status": "operational",
-      "ms": 1086,
+      "ms": 1014,
       "reason": null,
-      "lastCheckedAt": "2026-12-22T10:43:33.844Z",
+      "lastCheckedAt": "2026-12-22T17:41:58.713Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     },
@@ -20,9 +20,9 @@
       "name": "账号服务",
       "group": "对外入口",
       "status": "operational",
-      "ms": 1080,
+      "ms": 959,
       "reason": null,
-      "lastCheckedAt": "2026-12-22T10:43:33.844Z",
+      "lastCheckedAt": "2026-12-22T17:41:58.713Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     },
@@ -31,9 +31,9 @@
       "name": "管理后台",
       "group": "对外入口",
       "status": "operational",
-      "ms": 1443,
+      "ms": 1314,
       "reason": null,
-      "lastCheckedAt": "2026-12-22T10:43:33.844Z",
+      "lastCheckedAt": "2026-12-22T17:41:58.713Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     },
@@ -41,11 +41,11 @@
       "id": "context",
       "name": "内容服务（经对话 API 探测）",
       "group": "内部依赖",
-      "status": "degraded",
-      "ms": 6934,
+      "status": "operational",
+      "ms": 1456,
       "reason": null,
-      "lastCheckedAt": "2026-12-22T10:43:33.844Z",
-      "since": "2026-12-22T10:43:33.844Z",
+      "lastCheckedAt": "2026-12-22T17:41:58.713Z",
+      "since": "2026-12-22T17:41:58.713Z",
       "openIncident": null
     },
     {
@@ -53,9 +53,9 @@
       "name": "主数据库（经账号服务探测）",
       "group": "内部依赖",
       "status": "operational",
-      "ms": 1536,
+      "ms": 1360,
       "reason": null,
-      "lastCheckedAt": "2026-12-22T10:43:33.844Z",
+      "lastCheckedAt": "2026-12-22T17:41:58.713Z",
       "since": "2026-11-08T14:34:47.456Z",
       "openIncident": null
     },
@@ -64,9 +64,9 @@
       "name": "MCP 接入",
       "group": "内部依赖",
       "status": "operational",
-      "ms": 1557,
+      "ms": 1344,
       "reason": null,
-      "lastCheckedAt": "2026-12-22T10:43:33.844Z",
+      "lastCheckedAt": "2026-12-22T17:41:58.713Z",
       "since": "2026-10-29T15:52:40.702Z",
       "openIncident": null
     }
