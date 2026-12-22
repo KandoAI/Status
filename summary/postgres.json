@@ -1331,6 +1331,16 @@
       "down_minutes": 0,
       "avg_ms": 1483,
       "max_ms": 1771
+    },
+    {
+      "date": "2026-12-22",
+      "total": 1,
+      "up": 1,
+      "degraded": 0,
+      "down_count": 0,
+      "down_minutes": 0,
+      "avg_ms": 1598,
+      "max_ms": 1598
     }
   ]
 }
