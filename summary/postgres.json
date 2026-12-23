@@ -1344,13 +1344,13 @@
     },
     {
       "date": "2026-12-23",
-      "total": 2,
-      "up": 2,
+      "total": 3,
+      "up": 3,
       "degraded": 0,
       "down_count": 0,
       "down_minutes": 0,
-      "avg_ms": 1274,
-      "max_ms": 1284
+      "avg_ms": 1392,
+      "max_ms": 1628
     }
   ]
 }
