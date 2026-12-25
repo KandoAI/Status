@@ -1364,12 +1364,12 @@
     },
     {
       "date": "2026-12-25",
-      "total": 3,
-      "up": 2,
+      "total": 4,
+      "up": 3,
       "degraded": 1,
       "down_count": 0,
       "down_minutes": 0,
-      "avg_ms": 2721,
+      "avg_ms": 2447,
       "max_ms": 5518
     }
   ]
