@@ -1434,13 +1434,13 @@
     },
     {
       "date": "2027-01-01",
-      "total": 1,
-      "up": 1,
+      "total": 2,
+      "up": 2,
       "degraded": 0,
       "down_count": 0,
       "down_minutes": 0,
-      "avg_ms": 994,
-      "max_ms": 994
+      "avg_ms": 1641,
+      "max_ms": 2287
     }
   ]
 }
