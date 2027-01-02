@@ -1441,6 +1441,16 @@
       "down_minutes": 0,
       "avg_ms": 1579,
       "max_ms": 2113
+    },
+    {
+      "date": "2027-01-02",
+      "total": 1,
+      "up": 1,
+      "degraded": 0,
+      "down_count": 0,
+      "down_minutes": 0,
+      "avg_ms": 1624,
+      "max_ms": 1624
     }
   ]
 }
